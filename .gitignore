@@ -1,0 +1,5 @@
+# The release zip is attached to each GitHub release, never committed.
+# It is 25 MB and git would keep every version of it forever.
+*.zip
+*.7z
+*.rar
