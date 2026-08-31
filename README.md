@@ -28,7 +28,7 @@ The download contains two folders, each named after where it goes, plus full ins
 Needs [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases) — the **experimental** build, standard
 flavour (not the `zDEV-` one).
 
-If F1 does nothing, open `Binaries\Win64\ue4ss\UE4SS.log` and look for `DDS2 In-Game Wiki v2.0.0 READY`.
+If F1 does nothing, open `Binaries\Win64\ue4ss\UE4SS.log` and look for `DDS2 In-Game Wiki v1.0.0 READY`.
 No line means UE4SS did not load the mod folder; the line without a panel means the pak is missing.
 
 ## Compatibility
