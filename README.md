@@ -1,5 +1,7 @@
 # DDS2 In-Game Wiki
 
+[![CCgather: #9 worldwide, December 2026](https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038)](https://ccgather.com/leaderboard?u=mifsopo1)
+
 The whole [drugdealersim.com](https://drugdealersim.com/wiki/dds2) wiki, on a panel inside Drug Dealer
 Simulator 2. Press **F1**.
 
